@@ -1,0 +1,12 @@
+command:
+  - "streamlit"
+  - "run"
+  - "app.py"
+
+env:
+  - name: "DATABRICKS_WAREHOUSE_ID"
+    valueFrom: "sql-warehouse"
+  - name: "LAKEHOUSE_CATALOG_SCHEMA"
+    value: "workspace.steam_lakehouse"
+  - name: "STREAMLIT_GATHER_USAGE_STATS"
+    value: "false"
